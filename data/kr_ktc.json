@@ -1072,400 +1072,6 @@
   "first_seen": "2026-11-26T07:32Z"
  },
  {
-  "id": "KTC-00000517",
-  "source": "KR-KTC",
-  "authority": "KR",
-  "status": "종결",
-  "agency": "무역위원회",
-  "title": "대두유",
-  "product": "대두유",
-  "countries": [],
-  "targets": [],
-  "stage": "조사 종결",
-  "priority": 3,
-  "remedy": "CVD",
-  "case_numbers": [
-   ""
-  ],
-  "watch": [
-   "국내제소"
-  ],
-  "snippets": [],
-  "abstract": "조사번호  · 진행단계 조사종결",
-  "publication_date": "1900-01-01",
-  "html_url": "https://www.ktc.go.kr/comInvestList.do",
-  "pdf_url": null,
-  "first_seen": "2026-11-26T07:32Z"
- },
- {
-  "id": "KTC-00000516",
-  "source": "KR-KTC",
-  "authority": "KR",
-  "status": "종결",
-  "agency": "무역위원회",
-  "title": "대두박",
-  "product": "대두박",
-  "countries": [],
-  "targets": [],
-  "stage": "조사 종결",
-  "priority": 3,
-  "remedy": "CVD",
-  "case_numbers": [
-   ""
-  ],
-  "watch": [
-   "국내제소"
-  ],
-  "snippets": [],
-  "abstract": "조사번호  · 진행단계 조사종결",
-  "publication_date": "1900-01-01",
-  "html_url": "https://www.ktc.go.kr/comInvestList.do",
-  "pdf_url": null,
-  "first_seen": "2026-11-26T07:32Z"
- },
- {
-  "id": "KTC-00000515",
-  "source": "KR-KTC",
-  "authority": "KR",
-  "status": "종결",
-  "agency": "무역위원회",
-  "title": "미역",
-  "product": "미역",
-  "countries": [],
-  "targets": [],
-  "stage": "조사 종결",
-  "priority": 3,
-  "remedy": "CVD",
-  "case_numbers": [
-   ""
-  ],
-  "watch": [
-   "국내제소"
-  ],
-  "snippets": [],
-  "abstract": "조사번호  · 진행단계 조사종결",
-  "publication_date": "1900-01-01",
-  "html_url": "https://www.ktc.go.kr/comInvestList.do",
-  "pdf_url": null,
-  "first_seen": "2026-11-26T07:32Z"
- },
- {
-  "id": "KTC-00000514",
-  "source": "KR-KTC",
-  "authority": "KR",
-  "status": "종결",
-  "agency": "무역위원회",
-  "title": "식물성매트류",
-  "product": "식물성매트류",
-  "countries": [],
-  "targets": [],
-  "stage": "조사 종결",
-  "priority": 3,
-  "remedy": "CVD",
-  "case_numbers": [
-   ""
-  ],
-  "watch": [
-   "국내제소"
-  ],
-  "snippets": [],
-  "abstract": "조사번호  · 진행단계 조사종결",
-  "publication_date": "1900-01-01",
-  "html_url": "https://www.ktc.go.kr/comInvestList.do",
-  "pdf_url": null,
-  "first_seen": "2026-11-26T07:32Z"
- },
- {
-  "id": "KTC-00000513",
-  "source": "KR-KTC",
-  "authority": "KR",
-  "status": "종결",
-  "agency": "무역위원회",
-  "title": "볼베어링",
-  "product": "볼베어링",
-  "countries": [],
-  "targets": [],
-  "stage": "조사 종결",
-  "priority": 3,
-  "remedy": "CVD",
-  "case_numbers": [
-   ""
-  ],
-  "watch": [
-   "국내제소"
-  ],
-  "snippets": [],
-  "abstract": "조사번호  · 진행단계 조사종결",
-  "publication_date": "1900-01-01",
-  "html_url": "https://www.ktc.go.kr/comInvestList.do",
-  "pdf_url": null,
-  "first_seen": "2026-11-26T07:32Z"
- },
- {
-  "id": "KTC-00000512",
-  "source": "KR-KTC",
-  "authority": "KR",
-  "status": "종결",
-  "agency": "무역위원회",
-  "title": "우산 및 우산틀",
-  "product": "우산 및 우산틀",
-  "countries": [
-   "우"
-  ],
-  "targets": [
-   "OT"
-  ],
-  "stage": "조사 종결",
-  "priority": 3,
-  "remedy": "CVD",
-  "case_numbers": [
-   ""
-  ],
-  "watch": [
-   "국내제소"
-  ],
-  "snippets": [],
-  "abstract": "조사번호  · 진행단계 조사종결",
-  "publication_date": "1900-01-01",
-  "html_url": "https://www.ktc.go.kr/comInvestList.do",
-  "pdf_url": null,
-  "first_seen": "2026-11-26T07:32Z"
- },
- {
-  "id": "KTC-00000511",
-  "source": "KR-KTC",
-  "authority": "KR",
-  "status": "종결",
-  "agency": "무역위원회",
-  "title": "이쑤시개 및 기타 목제품",
-  "product": "이쑤시개 및 기타 목제품",
-  "countries": [],
-  "targets": [],
-  "stage": "조사 종결",
-  "priority": 3,
-  "remedy": "CVD",
-  "case_numbers": [
-   ""
-  ],
-  "watch": [
-   "국내제소"
-  ],
-  "snippets": [],
-  "abstract": "조사번호  · 진행단계 조사종결",
-  "publication_date": "1900-01-01",
-  "html_url": "https://www.ktc.go.kr/comInvestList.do",
-  "pdf_url": null,
-  "first_seen": "2026-11-26T07:32Z"
- },
- {
-  "id": "KTC-00000510",
-  "source": "KR-KTC",
-  "authority": "KR",
-  "status": "종결",
-  "agency": "무역위원회",
-  "title": "컴퓨터주기판",
-  "product": "컴퓨터주기판",
-  "countries": [],
-  "targets": [],
-  "stage": "조사 종결",
-  "priority": 3,
-  "remedy": "CVD",
-  "case_numbers": [
-   ""
-  ],
-  "watch": [
-   "국내제소"
-  ],
-  "snippets": [],
-  "abstract": "조사번호  · 진행단계 조사종결",
-  "publication_date": "1900-01-01",
-  "html_url": "https://www.ktc.go.kr/comInvestList.do",
-  "pdf_url": null,
-  "first_seen": "2026-11-26T07:32Z"
- },
- {
-  "id": "KTC-00000509",
-  "source": "KR-KTC",
-  "authority": "KR",
-  "status": "종결",
-  "agency": "무역위원회",
-  "title": "당면",
-  "product": "당면",
-  "countries": [],
-  "targets": [],
-  "stage": "조사 종결",
-  "priority": 3,
-  "remedy": "CVD",
-  "case_numbers": [
-   ""
-  ],
-  "watch": [
-   "국내제소"
-  ],
-  "snippets": [],
-  "abstract": "조사번호  · 진행단계 조사종결",
-  "publication_date": "1900-01-01",
-  "html_url": "https://www.ktc.go.kr/comInvestList.do",
-  "pdf_url": null,
-  "first_seen": "2026-11-26T07:32Z"
- },
- {
-  "id": "KTC-00000508",
-  "source": "KR-KTC",
-  "authority": "KR",
-  "status": "종결",
-  "agency": "무역위원회",
-  "title": "팝콘 옥수수",
-  "product": "팝콘 옥수수",
-  "countries": [],
-  "targets": [],
-  "stage": "조사 종결",
-  "priority": 3,
-  "remedy": "CVD",
-  "case_numbers": [
-   ""
-  ],
-  "watch": [
-   "국내제소"
-  ],
-  "snippets": [],
-  "abstract": "조사번호  · 진행단계 조사종결",
-  "publication_date": "1900-01-01",
-  "html_url": "https://www.ktc.go.kr/comInvestList.do",
-  "pdf_url": null,
-  "first_seen": "2026-11-26T07:32Z"
- },
- {
-  "id": "KTC-00000507",
-  "source": "KR-KTC",
-  "authority": "KR",
-  "status": "종결",
-  "agency": "무역위원회",
-  "title": "활석분",
-  "product": "활석분",
-  "countries": [],
-  "targets": [],
-  "stage": "조사 종결",
-  "priority": 3,
-  "remedy": "CVD",
-  "case_numbers": [
-   ""
-  ],
-  "watch": [
-   "국내제소"
-  ],
-  "snippets": [],
-  "abstract": "조사번호  · 진행단계 조사종결",
-  "publication_date": "1900-01-01",
-  "html_url": "https://www.ktc.go.kr/comInvestList.do",
-  "pdf_url": null,
-  "first_seen": "2026-11-26T07:32Z"
- },
- {
-  "id": "KTC-00000506",
-  "source": "KR-KTC",
-  "authority": "KR",
-  "status": "종결",
-  "agency": "무역위원회",
-  "title": "목할저",
-  "product": "목할저",
-  "countries": [],
-  "targets": [],
-  "stage": "조사 종결",
-  "priority": 3,
-  "remedy": "CVD",
-  "case_numbers": [
-   ""
-  ],
-  "watch": [
-   "국내제소"
-  ],
-  "snippets": [],
-  "abstract": "조사번호  · 진행단계 조사종결",
-  "publication_date": "1900-01-01",
-  "html_url": "https://www.ktc.go.kr/comInvestList.do",
-  "pdf_url": null,
-  "first_seen": "2026-11-26T07:32Z"
- },
- {
-  "id": "KTC-00000505",
-  "source": "KR-KTC",
-  "authority": "KR",
-  "status": "종결",
-  "agency": "무역위원회",
-  "title": "코코아분유",
-  "product": "코코아분유",
-  "countries": [],
-  "targets": [],
-  "stage": "조사 종결",
-  "priority": 3,
-  "remedy": "CVD",
-  "case_numbers": [
-   ""
-  ],
-  "watch": [
-   "국내제소"
-  ],
-  "snippets": [],
-  "abstract": "조사번호  · 진행단계 조사종결",
-  "publication_date": "1900-01-01",
-  "html_url": "https://www.ktc.go.kr/comInvestList.do",
-  "pdf_url": null,
-  "first_seen": "2026-11-26T07:32Z"
- },
- {
-  "id": "KTC-00000504",
-  "source": "KR-KTC",
-  "authority": "KR",
-  "status": "종결",
-  "agency": "무역위원회",
-  "title": "우모분",
-  "product": "우모분",
-  "countries": [],
-  "targets": [],
-  "stage": "조사 종결",
-  "priority": 3,
-  "remedy": "CVD",
-  "case_numbers": [
-   ""
-  ],
-  "watch": [
-   "국내제소"
-  ],
-  "snippets": [],
-  "abstract": "조사번호  · 진행단계 조사종결",
-  "publication_date": "1900-01-01",
-  "html_url": "https://www.ktc.go.kr/comInvestList.do",
-  "pdf_url": null,
-  "first_seen": "2026-11-26T07:32Z"
- },
- {
-  "id": "KTC-00000503",
-  "source": "KR-KTC",
-  "authority": "KR",
-  "status": "종결",
-  "agency": "무역위원회",
-  "title": "L-LDPE 필름",
-  "product": "L-LDPE 필름",
-  "countries": [],
-  "targets": [],
-  "stage": "조사 종결",
-  "priority": 3,
-  "remedy": "CVD",
-  "case_numbers": [
-   ""
-  ],
-  "watch": [
-   "국내제소"
-  ],
-  "snippets": [],
-  "abstract": "조사번호  · 진행단계 조사종결",
-  "publication_date": "1900-01-01",
-  "html_url": "https://www.ktc.go.kr/comInvestList.do",
-  "pdf_url": null,
-  "first_seen": "2026-11-26T07:32Z"
- },
- {
   "id": "KTC-00000502",
   "source": "KR-KTC",
   "authority": "KR",
@@ -1595,6 +1201,400 @@
   "snippets": [],
   "abstract": "조사번호  · 조사 종결",
   "publication_date": "1900-01-01",
+  "html_url": "https://www.ktc.go.kr/comInvestList.do",
+  "pdf_url": null,
+  "first_seen": "2026-11-26T07:32Z"
+ },
+ {
+  "id": "KTC-00000517",
+  "source": "KR-KTC",
+  "authority": "KR",
+  "status": "종결",
+  "agency": "무역위원회",
+  "title": "대두유",
+  "product": "대두유",
+  "countries": [],
+  "targets": [],
+  "stage": "조사 종결",
+  "priority": 3,
+  "remedy": "CVD",
+  "case_numbers": [
+   ""
+  ],
+  "watch": [
+   "국내제소"
+  ],
+  "snippets": [],
+  "abstract": "조사번호  · 진행단계 조사종결",
+  "publication_date": null,
+  "html_url": "https://www.ktc.go.kr/comInvestList.do",
+  "pdf_url": null,
+  "first_seen": "2026-11-26T07:32Z"
+ },
+ {
+  "id": "KTC-00000516",
+  "source": "KR-KTC",
+  "authority": "KR",
+  "status": "종결",
+  "agency": "무역위원회",
+  "title": "대두박",
+  "product": "대두박",
+  "countries": [],
+  "targets": [],
+  "stage": "조사 종결",
+  "priority": 3,
+  "remedy": "CVD",
+  "case_numbers": [
+   ""
+  ],
+  "watch": [
+   "국내제소"
+  ],
+  "snippets": [],
+  "abstract": "조사번호  · 진행단계 조사종결",
+  "publication_date": null,
+  "html_url": "https://www.ktc.go.kr/comInvestList.do",
+  "pdf_url": null,
+  "first_seen": "2026-11-26T07:32Z"
+ },
+ {
+  "id": "KTC-00000515",
+  "source": "KR-KTC",
+  "authority": "KR",
+  "status": "종결",
+  "agency": "무역위원회",
+  "title": "미역",
+  "product": "미역",
+  "countries": [],
+  "targets": [],
+  "stage": "조사 종결",
+  "priority": 3,
+  "remedy": "CVD",
+  "case_numbers": [
+   ""
+  ],
+  "watch": [
+   "국내제소"
+  ],
+  "snippets": [],
+  "abstract": "조사번호  · 진행단계 조사종결",
+  "publication_date": null,
+  "html_url": "https://www.ktc.go.kr/comInvestList.do",
+  "pdf_url": null,
+  "first_seen": "2026-11-26T07:32Z"
+ },
+ {
+  "id": "KTC-00000514",
+  "source": "KR-KTC",
+  "authority": "KR",
+  "status": "종결",
+  "agency": "무역위원회",
+  "title": "식물성매트류",
+  "product": "식물성매트류",
+  "countries": [],
+  "targets": [],
+  "stage": "조사 종결",
+  "priority": 3,
+  "remedy": "CVD",
+  "case_numbers": [
+   ""
+  ],
+  "watch": [
+   "국내제소"
+  ],
+  "snippets": [],
+  "abstract": "조사번호  · 진행단계 조사종결",
+  "publication_date": null,
+  "html_url": "https://www.ktc.go.kr/comInvestList.do",
+  "pdf_url": null,
+  "first_seen": "2026-11-26T07:32Z"
+ },
+ {
+  "id": "KTC-00000513",
+  "source": "KR-KTC",
+  "authority": "KR",
+  "status": "종결",
+  "agency": "무역위원회",
+  "title": "볼베어링",
+  "product": "볼베어링",
+  "countries": [],
+  "targets": [],
+  "stage": "조사 종결",
+  "priority": 3,
+  "remedy": "CVD",
+  "case_numbers": [
+   ""
+  ],
+  "watch": [
+   "국내제소"
+  ],
+  "snippets": [],
+  "abstract": "조사번호  · 진행단계 조사종결",
+  "publication_date": null,
+  "html_url": "https://www.ktc.go.kr/comInvestList.do",
+  "pdf_url": null,
+  "first_seen": "2026-11-26T07:32Z"
+ },
+ {
+  "id": "KTC-00000512",
+  "source": "KR-KTC",
+  "authority": "KR",
+  "status": "종결",
+  "agency": "무역위원회",
+  "title": "우산 및 우산틀",
+  "product": "우산 및 우산틀",
+  "countries": [
+   "우"
+  ],
+  "targets": [
+   "OT"
+  ],
+  "stage": "조사 종결",
+  "priority": 3,
+  "remedy": "CVD",
+  "case_numbers": [
+   ""
+  ],
+  "watch": [
+   "국내제소"
+  ],
+  "snippets": [],
+  "abstract": "조사번호  · 진행단계 조사종결",
+  "publication_date": null,
+  "html_url": "https://www.ktc.go.kr/comInvestList.do",
+  "pdf_url": null,
+  "first_seen": "2026-11-26T07:32Z"
+ },
+ {
+  "id": "KTC-00000511",
+  "source": "KR-KTC",
+  "authority": "KR",
+  "status": "종결",
+  "agency": "무역위원회",
+  "title": "이쑤시개 및 기타 목제품",
+  "product": "이쑤시개 및 기타 목제품",
+  "countries": [],
+  "targets": [],
+  "stage": "조사 종결",
+  "priority": 3,
+  "remedy": "CVD",
+  "case_numbers": [
+   ""
+  ],
+  "watch": [
+   "국내제소"
+  ],
+  "snippets": [],
+  "abstract": "조사번호  · 진행단계 조사종결",
+  "publication_date": null,
+  "html_url": "https://www.ktc.go.kr/comInvestList.do",
+  "pdf_url": null,
+  "first_seen": "2026-11-26T07:32Z"
+ },
+ {
+  "id": "KTC-00000510",
+  "source": "KR-KTC",
+  "authority": "KR",
+  "status": "종결",
+  "agency": "무역위원회",
+  "title": "컴퓨터주기판",
+  "product": "컴퓨터주기판",
+  "countries": [],
+  "targets": [],
+  "stage": "조사 종결",
+  "priority": 3,
+  "remedy": "CVD",
+  "case_numbers": [
+   ""
+  ],
+  "watch": [
+   "국내제소"
+  ],
+  "snippets": [],
+  "abstract": "조사번호  · 진행단계 조사종결",
+  "publication_date": null,
+  "html_url": "https://www.ktc.go.kr/comInvestList.do",
+  "pdf_url": null,
+  "first_seen": "2026-11-26T07:32Z"
+ },
+ {
+  "id": "KTC-00000509",
+  "source": "KR-KTC",
+  "authority": "KR",
+  "status": "종결",
+  "agency": "무역위원회",
+  "title": "당면",
+  "product": "당면",
+  "countries": [],
+  "targets": [],
+  "stage": "조사 종결",
+  "priority": 3,
+  "remedy": "CVD",
+  "case_numbers": [
+   ""
+  ],
+  "watch": [
+   "국내제소"
+  ],
+  "snippets": [],
+  "abstract": "조사번호  · 진행단계 조사종결",
+  "publication_date": null,
+  "html_url": "https://www.ktc.go.kr/comInvestList.do",
+  "pdf_url": null,
+  "first_seen": "2026-11-26T07:32Z"
+ },
+ {
+  "id": "KTC-00000508",
+  "source": "KR-KTC",
+  "authority": "KR",
+  "status": "종결",
+  "agency": "무역위원회",
+  "title": "팝콘 옥수수",
+  "product": "팝콘 옥수수",
+  "countries": [],
+  "targets": [],
+  "stage": "조사 종결",
+  "priority": 3,
+  "remedy": "CVD",
+  "case_numbers": [
+   ""
+  ],
+  "watch": [
+   "국내제소"
+  ],
+  "snippets": [],
+  "abstract": "조사번호  · 진행단계 조사종결",
+  "publication_date": null,
+  "html_url": "https://www.ktc.go.kr/comInvestList.do",
+  "pdf_url": null,
+  "first_seen": "2026-11-26T07:32Z"
+ },
+ {
+  "id": "KTC-00000507",
+  "source": "KR-KTC",
+  "authority": "KR",
+  "status": "종결",
+  "agency": "무역위원회",
+  "title": "활석분",
+  "product": "활석분",
+  "countries": [],
+  "targets": [],
+  "stage": "조사 종결",
+  "priority": 3,
+  "remedy": "CVD",
+  "case_numbers": [
+   ""
+  ],
+  "watch": [
+   "국내제소"
+  ],
+  "snippets": [],
+  "abstract": "조사번호  · 진행단계 조사종결",
+  "publication_date": null,
+  "html_url": "https://www.ktc.go.kr/comInvestList.do",
+  "pdf_url": null,
+  "first_seen": "2026-11-26T07:32Z"
+ },
+ {
+  "id": "KTC-00000506",
+  "source": "KR-KTC",
+  "authority": "KR",
+  "status": "종결",
+  "agency": "무역위원회",
+  "title": "목할저",
+  "product": "목할저",
+  "countries": [],
+  "targets": [],
+  "stage": "조사 종결",
+  "priority": 3,
+  "remedy": "CVD",
+  "case_numbers": [
+   ""
+  ],
+  "watch": [
+   "국내제소"
+  ],
+  "snippets": [],
+  "abstract": "조사번호  · 진행단계 조사종결",
+  "publication_date": null,
+  "html_url": "https://www.ktc.go.kr/comInvestList.do",
+  "pdf_url": null,
+  "first_seen": "2026-11-26T07:32Z"
+ },
+ {
+  "id": "KTC-00000505",
+  "source": "KR-KTC",
+  "authority": "KR",
+  "status": "종결",
+  "agency": "무역위원회",
+  "title": "코코아분유",
+  "product": "코코아분유",
+  "countries": [],
+  "targets": [],
+  "stage": "조사 종결",
+  "priority": 3,
+  "remedy": "CVD",
+  "case_numbers": [
+   ""
+  ],
+  "watch": [
+   "국내제소"
+  ],
+  "snippets": [],
+  "abstract": "조사번호  · 진행단계 조사종결",
+  "publication_date": null,
+  "html_url": "https://www.ktc.go.kr/comInvestList.do",
+  "pdf_url": null,
+  "first_seen": "2026-11-26T07:32Z"
+ },
+ {
+  "id": "KTC-00000504",
+  "source": "KR-KTC",
+  "authority": "KR",
+  "status": "종결",
+  "agency": "무역위원회",
+  "title": "우모분",
+  "product": "우모분",
+  "countries": [],
+  "targets": [],
+  "stage": "조사 종결",
+  "priority": 3,
+  "remedy": "CVD",
+  "case_numbers": [
+   ""
+  ],
+  "watch": [
+   "국내제소"
+  ],
+  "snippets": [],
+  "abstract": "조사번호  · 진행단계 조사종결",
+  "publication_date": null,
+  "html_url": "https://www.ktc.go.kr/comInvestList.do",
+  "pdf_url": null,
+  "first_seen": "2026-11-26T07:32Z"
+ },
+ {
+  "id": "KTC-00000503",
+  "source": "KR-KTC",
+  "authority": "KR",
+  "status": "종결",
+  "agency": "무역위원회",
+  "title": "L-LDPE 필름",
+  "product": "L-LDPE 필름",
+  "countries": [],
+  "targets": [],
+  "stage": "조사 종결",
+  "priority": 3,
+  "remedy": "CVD",
+  "case_numbers": [
+   ""
+  ],
+  "watch": [
+   "국내제소"
+  ],
+  "snippets": [],
+  "abstract": "조사번호  · 진행단계 조사종결",
+  "publication_date": null,
   "html_url": "https://www.ktc.go.kr/comInvestList.do",
   "pdf_url": null,
   "first_seen": "2026-11-26T07:32Z"
