@@ -1206,6 +1206,36 @@
   "first_seen": "2026-11-26T07:32Z"
  },
  {
+  "id": "KTC-00000877",
+  "source": "KR-KTC",
+  "authority": "KR",
+  "status": "진행",
+  "agency": "무역위원회",
+  "title": "중국산 플로트 판유리에 대한 덤핑방지부과 종료재심사(5차)",
+  "product": "플로트 판유리",
+  "countries": [
+   "중국"
+  ],
+  "targets": [
+   "CN"
+  ],
+  "stage": "일몰재심(종료재심사)",
+  "priority": 2,
+  "remedy": "AD",
+  "case_numbers": [
+   "구제 23-2026-11호"
+  ],
+  "watch": [
+   "국내제소"
+  ],
+  "snippets": [],
+  "abstract": "조사번호 구제 23-2026-11호 · 진행단계 조사실행",
+  "publication_date": null,
+  "html_url": "https://www.ktc.go.kr/proInvestList.do",
+  "pdf_url": null,
+  "first_seen": "2026-12-14T14:40Z"
+ },
+ {
   "id": "KTC-00000517",
   "source": "KR-KTC",
   "authority": "KR",
