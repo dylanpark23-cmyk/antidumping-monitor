@@ -64,36 +64,6 @@
   "first_seen": "2026-11-26T07:32Z"
  },
  {
-  "id": "KTC-00000872",
-  "source": "KR-KTC",
-  "authority": "KR",
-  "status": "진행",
-  "agency": "무역위원회",
-  "title": "중국산 폴리에스테르 장섬유 완전연신사에 대한 덤핑방지관세 부과 종료재심사(1차)",
-  "product": "폴리에스테르 장섬유 완전연신사(FDY)",
-  "countries": [
-   "중국"
-  ],
-  "targets": [
-   "CN"
-  ],
-  "stage": "일몰재심(종료재심사)",
-  "priority": 2,
-  "remedy": "AD",
-  "case_numbers": [
-   "구제 23-2026-8호"
-  ],
-  "watch": [
-   "국내제소"
-  ],
-  "snippets": [],
-  "abstract": "조사번호 구제 23-2026-8호 · 진행단계 조사실행",
-  "publication_date": "2026-09-03",
-  "html_url": "https://www.ktc.go.kr/proInvestList.do",
-  "pdf_url": null,
-  "first_seen": "2026-11-26T07:32Z"
- },
- {
   "id": "KTC-00000870",
   "source": "KR-KTC",
   "authority": "KR",
@@ -303,36 +273,6 @@
   "snippets": [],
   "abstract": "조사번호 구제 23-2026-3호 · 진행단계 조사실행",
   "publication_date": "2026-03-19",
-  "html_url": "https://www.ktc.go.kr/proInvestList.do",
-  "pdf_url": null,
-  "first_seen": "2026-11-26T07:32Z"
- },
- {
-  "id": "KTC-00000859",
-  "source": "KR-KTC",
-  "authority": "KR",
-  "status": "진행",
-  "agency": "무역위원회",
-  "title": "중국산 인쇄제판용 평면모양 사진플레이트에 대한 덤핑방지관세 부과 종료재심사(2차)",
-  "product": "인쇄제판용 평면모양 사진플레이트",
-  "countries": [
-   "중국"
-  ],
-  "targets": [
-   "CN"
-  ],
-  "stage": "일몰재심(종료재심사)",
-  "priority": 2,
-  "remedy": "AD",
-  "case_numbers": [
-   "구제 23-2025-13호"
-  ],
-  "watch": [
-   "국내제소"
-  ],
-  "snippets": [],
-  "abstract": "조사번호 구제 23-2025-13호 · 진행단계 조사실행",
-  "publication_date": "2026-01-08",
   "html_url": "https://www.ktc.go.kr/proInvestList.do",
   "pdf_url": null,
   "first_seen": "2026-11-26T07:32Z"
@@ -1234,6 +1174,66 @@
   "html_url": "https://www.ktc.go.kr/proInvestList.do",
   "pdf_url": null,
   "first_seen": "2026-12-14T14:40Z"
+ },
+ {
+  "id": "KTC-00000872",
+  "source": "KR-KTC",
+  "authority": "KR",
+  "status": "진행",
+  "agency": "무역위원회",
+  "title": "중국산 폴리에스테르 장섬유 완전연신사에 대한 덤핑방지관세 부과 종료재심사(1차)",
+  "product": "폴리에스테르 장섬유 완전연신사(FDY)",
+  "countries": [
+   "중국"
+  ],
+  "targets": [
+   "CN"
+  ],
+  "stage": "일몰재심(종료재심사)",
+  "priority": 2,
+  "remedy": "AD",
+  "case_numbers": [
+   "구제 23-2026-8호"
+  ],
+  "watch": [
+   "국내제소"
+  ],
+  "snippets": [],
+  "abstract": "조사번호 구제 23-2026-8호 · 진행단계 조사실행",
+  "publication_date": null,
+  "html_url": "https://www.ktc.go.kr/proInvestList.do",
+  "pdf_url": null,
+  "first_seen": "2026-11-26T07:32Z"
+ },
+ {
+  "id": "KTC-00000859",
+  "source": "KR-KTC",
+  "authority": "KR",
+  "status": "진행",
+  "agency": "무역위원회",
+  "title": "중국산 인쇄제판용 평면모양 사진플레이트에 대한 덤핑방지관세 부과 종료재심사(2차)",
+  "product": "인쇄제판용 평면모양 사진플레이트",
+  "countries": [
+   "중국"
+  ],
+  "targets": [
+   "CN"
+  ],
+  "stage": "일몰재심(종료재심사)",
+  "priority": 2,
+  "remedy": "AD",
+  "case_numbers": [
+   "구제 23-2025-13호"
+  ],
+  "watch": [
+   "국내제소"
+  ],
+  "snippets": [],
+  "abstract": "조사번호 구제 23-2025-13호 · 진행단계 조사실행",
+  "publication_date": null,
+  "html_url": "https://www.ktc.go.kr/proInvestList.do",
+  "pdf_url": null,
+  "first_seen": "2026-11-26T07:32Z"
  },
  {
   "id": "KTC-00000517",
